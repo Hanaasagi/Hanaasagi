@@ -98,9 +98,9 @@ Japanese:
 Chinese:
 
 <!-- BLOG-POST-LIST-ZH:START -->
-- 🎁 [tgrep 源码阅读：trigram 索引](https://blog.dreamfever.me/posts/2026-10-06-trigram-indexed-search/) 
+- 🎁 [从源码看 HF token 计数的内存差异](https://blog.dreamfever.me/posts/2026-11-15-hf-tokenizer-memory/) 
 
-- ✨ [为什么 curl 127.1 会请求 127.0.0.1](https://blog.dreamfever.me/posts/2026-09-27-curl-127-1/) 
+- ✨ [tgrep 源码阅读：trigram 索引](https://blog.dreamfever.me/posts/2026-10-06-trigram-indexed-search/) 
 <!-- BLOG-POST-LIST-ZH:END -->
 
 <!--START_SECTION:waka-->
