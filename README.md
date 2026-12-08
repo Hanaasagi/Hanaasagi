@@ -104,11 +104,15 @@ Chinese:
 <!-- BLOG-POST-LIST-ZH:END -->
 
 <!--START_SECTION:waka-->
+<!--
+Disabled: the `WakaTime Readme` workflow (athul/waka-readme) kept failing, so the
+workflow file was renamed to `.github/workflows/wakatime.yaml.disabled` and this
+stats block is commented out. Rename the file back to re-enable.
 
 ```txt
 No activity tracked
 ```
-
+-->
 <!--END_SECTION:waka-->
 
 
